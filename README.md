@@ -1,3 +1,4 @@
+<img width="800" height="800" alt="Layout 15_cr" src="https://github.com/user-attachments/assets/bde417b1-aed5-4486-b9bc-c46f3447426e" />
 # Relief Hachure Generator for QGIS
 
 A PyQGIS script for generating traditional relief hachures (Bergstriche) from digital elevation data.
